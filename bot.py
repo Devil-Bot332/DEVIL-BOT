@@ -1,7 +1,4 @@
-# DEVIL BOT
-# WhatsApp Group Moderation Bot
 
-BOT_NAME = "DEVIL BOT"
 
 BLOCKED_WORDS = ["spam", "scam"]
 
