@@ -1,0 +1,13 @@
+name: DEVIL BOT
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start DEVIL BOT
+        run: echo "DEVIL BOT is ready"
